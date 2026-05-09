@@ -1,0 +1,296 @@
+[
+  {
+    "branch": "First Year",
+    "semesters": [
+      {
+        "semester": "I",
+        "subjects": [
+          {
+            "subject": "Engineering Mathematics-I",
+            "code": "1FY2-01",
+            "credits": 4
+          },
+          {
+            "subject": "Engineering Physics",
+            "code": "1FY2-02",
+            "credits": 4
+          },
+          {
+            "subject": "Engineering Chemistry",
+            "code": "1FY2-03",
+            "credits": 4
+          },
+          {
+            "subject": "Communication Skills",
+            "code": "1FY1-04",
+            "credits": 2
+          },
+          {
+            "subject": "Human Values",
+            "code": "1FY1-05",
+            "credits": 2
+          },
+          {
+            "subject": "Programming for Problem Solving",
+            "code": "1FY3-06",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Mechanical Engineering",
+            "code": "1FY3-07",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Electrical Engineering",
+            "code": "1FY3-08",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Civil Engineering",
+            "code": "1FY3-09",
+            "credits": 2
+          },
+          {
+            "subject": "Engineering Physics Lab",
+            "code": "1FY2-20",
+            "credits": 1
+          },
+          {
+            "subject": "Engineering Chemistry Lab",
+            "code": "1FY2-21",
+            "credits": 1
+          },
+          {
+            "subject": "Language Lab",
+            "code": "1FY1-22",
+            "credits": 1
+          },
+          {
+            "subject": "Human Values Activities",
+            "code": "1FY1-23",
+            "credits": 1
+          },
+          {
+            "subject": "Computer Programming Lab",
+            "code": "1FY3-24",
+            "credits": 1.5
+          },
+          {
+            "subject": "Manufacturing Practices Workshop",
+            "code": "1FY3-25",
+            "credits": 1.5
+          },
+          {
+            "subject": "Basic Electrical Engineering Lab",
+            "code": "1FY3-26",
+            "credits": 1
+          },
+          {
+            "subject": "Basic Civil Engineering Lab",
+            "code": "1FY3-27",
+            "credits": 1
+          },
+          {
+            "subject": "Computer Aided Engineering Graphics",
+            "code": "1FY3-28",
+            "credits": 1.5
+          },
+          {
+            "subject": "Computer Aided Machine Drawing",
+            "code": "1FY3-29",
+            "credits": 1.5
+          },
+          
+          {
+            "category": "Foundation",
+            "code": "FECxx",
+            "subject": "Foundation Courses",
+            "credits": 0.5
+          }
+        ]
+      },
+      {
+        "semester": "II",
+        "subjects": [
+          {
+            "subject": "Engineering Mathematics-II",
+            "code": "2FY2-01",
+            "credits": 4
+          },
+          {
+            "subject": "Engineering Physics",
+            "code": "2FY2-02",
+            "credits": 4
+          },
+          {
+            "subject": "Engineering Chemistry",
+            "code": "2FY2-03",
+            "credits": 4
+          },
+          {
+            "subject": "Communication Skills",
+            "code": "2FY1-04",
+            "credits": 2
+          },
+          {
+            "subject": "Human Values",
+            "code": "2FY1-05",
+            "credits": 2
+          },
+          {
+            "subject": "Programming for Problem Solving",
+            "code": "2FY3-06",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Mechanical Engineering",
+            "code": "2FY3-07",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Electrical Engineering",
+            "code": "2FY3-08",
+            "credits": 2
+          },
+          {
+            "subject": "Basic Civil Engineering",
+            "code": "2FY3-09",
+            "credits": 2
+          },
+          {
+            "subject": "Engineering Physics Lab",
+            "code": "2FY2-20",
+            "credits": 1
+          },
+          {
+            "subject": "Engineering Chemistry Lab",
+            "code": "2FY2-21",
+            "credits": 1
+          },
+          {
+            "subject": "Language Lab",
+            "code": "2FY1-22",
+            "credits": 1
+          },
+          {
+            "subject": "Human Values Activities",
+            "code": "2FY1-23",
+            "credits": 1
+          },
+          {
+            "subject": "Computer Programming Lab",
+            "code": "2FY3-24",
+            "credits": 1.5
+          },
+          {
+            "subject": "Manufacturing Practices Workshop",
+            "code": "2FY3-25",
+            "credits": 1.5
+          },
+          {
+            "subject": "Basic Electrical Engineering Lab",
+            "code": "2FY3-26",
+            "credits": 1
+          },
+          {
+            "subject": "Basic Civil Engineering Lab",
+            "code": "2FY3-27",
+            "credits": 1
+          },
+          {
+            "subject": "Computer Aided Engineering Graphics",
+            "code": "2FY3-28",
+            "credits": 1.5
+          },
+          {
+            "subject": "Computer Aided Machine Drawing",
+            "code": "2FY3-29",
+            "credits": 1.5
+          },
+
+          {
+            "category": "Foundation",
+            "code": "FECxx",
+            "subject": "Foundation Courses",
+            "credits": 0.5
+          }
+        ]
+      }
+    ]
+  },
+  {
+  "branch": "Electronics Instrumentation & Control",
+  "semesters": [
+    {
+      "semester": "III",
+      "subjects": [
+        {
+          "subject": "Advanced Engineering Mathematics-I",
+          "code": "3EI2-01",
+          "credits": 3
+        },
+        {
+          "subject": "Technical Communication",
+          "code": "3EI1-02",
+          "credits": 2
+        },
+        {
+          "subject": "Managerial Economics and Financial Accounting",
+          "code": "3EI1-03",
+          "credits": 2
+        },
+        {
+          "subject": "Digital System Design",
+          "code": "3EI4-04",
+          "credits": 3
+        },
+        {
+          "subject": "Signal & Systems",
+          "code": "3EI4-05",
+          "credits": 3
+        },
+        {
+          "subject": "Network Theory",
+          "code": "3EI4-06",
+          "credits": 4
+        },
+        {
+          "subject": "Electronics Devices",
+          "code": "3EI4-07",
+          "credits": 4
+        },
+        {
+          "subject": "Electronics Devices Lab",
+          "code": "3EI4-21",
+          "credits": 1
+        },
+        {
+          "subject": "Digital System Design Lab",
+          "code": "3EI4-22",
+          "credits": 1
+        },
+        {
+          "subject": "Signal Processing Lab",
+          "code": "3EI4-23",
+          "credits": 1
+        },
+        {
+          "subject": "Computer Programming Lab-I",
+          "code": "3EI3-24",
+          "credits": 1
+        },
+        {
+          "subject": "Industrial Training",
+          "code": "3EI7-30",
+          "credits": 1
+        },
+        {
+          "subject": "Foundation Courses",
+          "code": "FECxx",
+          "credits": 0.5
+        }
+      ]
+    }
+  ]
+}
+]

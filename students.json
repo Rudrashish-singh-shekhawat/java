@@ -1,0 +1,542 @@
+[
+  {
+    "roll_no": "24EUCEI001",
+    "candidate_name": "ADITYA CHAUHAN",
+    "father_name": "RAJ RAJESHWAR SINGH",
+    "mother_name": "SANTOSH SINGH",
+    "enrollment_no": "24E1UCEIM45P001",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI002",
+    "candidate_name": "AKSHAT KHANDELWAL",
+    "father_name": "VINAY KUMAR KHANDELWAL",
+    "mother_name": "SAROJ",
+    "enrollment_no": "24E1UCEIM00P002",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI003",
+    "candidate_name": "ANUJ SUNDA",
+    "father_name": "CHHOTE LAL",
+    "mother_name": "MANJU DEVI",
+    "enrollment_no": "24E1UCEIM30P003",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI004",
+    "candidate_name": "ANURAG MEENA",
+    "father_name": "SATISH KUMAR MEENA",
+    "mother_name": "MANISHA MEENA",
+    "enrollment_no": "24E1UCEIM20P004",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI005",
+    "candidate_name": "ARVIND MEENA",
+    "father_name": "RESH RAM MEENA",
+    "mother_name": "MOSHMI MEENA",
+    "enrollment_no": "24E1UCEIM20P005",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI006",
+    "candidate_name": "ASHISH",
+    "father_name": "SUBHASH CHAND",
+    "mother_name": "NIRMLA DEVI",
+    "enrollment_no": "24E1UCEIM30P006",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI007",
+    "candidate_name": "AYUSHI KHEMKA",
+    "father_name": "SUNIL KHEMKA",
+    "mother_name": "ANITA KHEMKA",
+    "enrollment_no": "24E1UCEIF00P007",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI008",
+    "candidate_name": "BINTI BUNKER",
+    "father_name": "MR. JAGDISH BUNKER",
+    "mother_name": "MRS. SUSHILA BUNKER",
+    "enrollment_no": "24E1UCEIF10P008",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI009",
+    "candidate_name": "CHETAN PRAKASH PALIWAL",
+    "father_name": "BHERU LAL",
+    "mother_name": "JANKI DEVI PALIWAL",
+    "enrollment_no": "24E1UCEIM40P009",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI010",
+    "candidate_name": "CHETAN SINGH",
+    "father_name": "SANGRAM SINGH",
+    "mother_name": "SUSHIL KANWAR",
+    "enrollment_no": "24E1UCEIM40P010",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI011",
+    "candidate_name": "DEEPIKA DHAKED",
+    "father_name": "RAMESH DHAKED",
+    "mother_name": "AARTI",
+    "enrollment_no": "24E1UCEIF30P011",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI012",
+    "candidate_name": "DURLABH JIYANI",
+    "father_name": "PURUSHOTTAM DASS",
+    "mother_name": "LAXMI",
+    "enrollment_no": "24E1UCEIM00P012",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI013",
+    "candidate_name": "GARV GUPTA",
+    "father_name": "HEMANT KUMAR GUPTA",
+    "mother_name": "RIYA GUPTA",
+    "enrollment_no": "24E1UCEIM40P013",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI014",
+    "candidate_name": "GAURAV AGRAWAL",
+    "father_name": "VIKAS KUMAR GUPTA",
+    "mother_name": "PRAVESH AGARWAL",
+    "enrollment_no": "24E1UCEIM00P014",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI015",
+    "candidate_name": "GAZAL BUX",
+    "father_name": "KHALID S BUX",
+    "mother_name": "RESHMA",
+    "enrollment_no": "24E1UCEIF40P015",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI016",
+    "candidate_name": "GHANSHAYAM SHARMA",
+    "father_name": "RAMAWATAR",
+    "mother_name": "RAMI DEVI",
+    "enrollment_no": "24E1UCEIM00P016",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI017",
+    "candidate_name": "HARSHITA CHOURASIA",
+    "father_name": "SATYA PRAKASH SHARMA",
+    "mother_name": "VANDANA CHOURASIA",
+    "enrollment_no": "24E1UCEIF30P017",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI018",
+    "candidate_name": "HIMANSHI SINGH BHATI",
+    "father_name": "BHANWAR SINGH",
+    "mother_name": "PRAKASH KANWAR",
+    "enrollment_no": "24E1UCEIF01P018",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI019",
+    "candidate_name": "IRAM BANU DYER",
+    "father_name": "ZAKIR HUSSAIN DYER",
+    "mother_name": "NASEEM BANU DYER",
+    "enrollment_no": "24E1UCEIF40P019",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI020",
+    "candidate_name": "ISHAN RAJANI",
+    "father_name": "ASHOK KUMAR RAJANI",
+    "mother_name": "ASHA RAJANI",
+    "enrollment_no": "24E1UCEIM40P020",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI021",
+    "candidate_name": "KESHAV TANWAR",
+    "father_name": "SURESH TANWAR",
+    "mother_name": "MITHILESH KUMARI",
+    "enrollment_no": "24E1UCEIM30P021",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI022",
+    "candidate_name": "KHUSHI MEGHWAL",
+    "father_name": "RAM KUMAR MEGHWAL",
+    "mother_name": "KALAWATI BAI",
+    "enrollment_no": "24E1UCEIF10P022",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI023",
+    "candidate_name": "KULDEEP CHOUDHARY",
+    "father_name": "RAMLAXMAN CHOUDHARY",
+    "mother_name": "RAJESH CHOUDHARY",
+    "enrollment_no": "24E1UCEIM30P023",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI024",
+    "candidate_name": "LAKHAN GAUR",
+    "father_name": "SHARWAN KUMAR",
+    "mother_name": "BASANTI DEVI",
+    "enrollment_no": "24E1UCEIM00P024",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI025",
+    "candidate_name": "LAXITA SHARMA",
+    "father_name": "RAMKUNWAR SHARMA",
+    "mother_name": "SUMAN DEVI",
+    "enrollment_no": "24E1UCEIF00P025",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI026",
+    "candidate_name": "MANISH LOCHHIB",
+    "father_name": "SHANKAR LAL JAT",
+    "mother_name": "MANJU DEVI",
+    "enrollment_no": "24E1UCEIM30P026",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI027",
+    "candidate_name": "MOHD. ASAD KHAN",
+    "father_name": "AHTESHAM ATHAR KHAN",
+    "mother_name": "NAZNEEN KHAN",
+    "enrollment_no": "24E1UCEIM30P027",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI028",
+    "candidate_name": "MOHIT GAHLOT",
+    "father_name": "JAYRAM GAHLOT",
+    "mother_name": "MANJU DEVI",
+    "enrollment_no": "24E1UCEIM10P028",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI029",
+    "candidate_name": "NARENDRA BATESARA",
+    "father_name": "LAXMAN RAM",
+    "mother_name": "INDRA",
+    "enrollment_no": "24E1UCEIM30P029",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI030",
+    "candidate_name": "NITIN GAURWAL",
+    "father_name": "JAGRAM MEENA",
+    "mother_name": "GEETA DEVI",
+    "enrollment_no": "24E1UCEIM20P030",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI031",
+    "candidate_name": "NITIN KUMAR",
+    "father_name": "UMESH KUMAR",
+    "mother_name": "ANITA DEVI",
+    "enrollment_no": "24E1UCEIM30P031",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI032",
+    "candidate_name": "NITIN KUMAR",
+    "father_name": "DULICHAND",
+    "mother_name": "KALAVATI DEVI",
+    "enrollment_no": "24E1UCEIM30P032",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI033",
+    "candidate_name": "NITU KUMARI",
+    "father_name": "DURGA PRASAD YADAV",
+    "mother_name": "PREMNI DEVI",
+    "enrollment_no": "24E1UCEIF30P033",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI034",
+    "candidate_name": "OM GUPTA",
+    "father_name": "SUNIL GUPTA",
+    "mother_name": "CHANCHAL",
+    "enrollment_no": "24E1UCEIM00P034",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI035",
+    "candidate_name": "PALAK",
+    "father_name": "RANJEET SINGH",
+    "mother_name": "PINKI BAI",
+    "enrollment_no": "24E1UCEIF30P035",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI036",
+    "candidate_name": "PALLAVI RAJMAN",
+    "father_name": "HEMRAJ SINGH",
+    "mother_name": "MAN KANWAR",
+    "enrollment_no": "24E1UCEIF40P036",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI037",
+    "candidate_name": "PARTH PRAKASH AWASTHI",
+    "father_name": "LOKESH AWASTHI",
+    "mother_name": "ARCHANA AWASTHI",
+    "enrollment_no": "24E1UCEIM00P037",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI038",
+    "candidate_name": "RAHUL MAHAWAR",
+    "father_name": "HARIOM MAHAWAR",
+    "mother_name": "SOMA DEVI",
+    "enrollment_no": "24E1UCEIM10P038",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI039",
+    "candidate_name": "RAHUL MEENA",
+    "father_name": "PRAKASH KUMAR",
+    "mother_name": "SUMAN DEVI",
+    "enrollment_no": "24E1UCEIM20P039",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI040",
+    "candidate_name": "RAJESH VAISHNAV",
+    "father_name": "GOVARDHAN DAS",
+    "mother_name": "KALAVATI BAI",
+    "enrollment_no": "24E1UCEIM30P040",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI041",
+    "candidate_name": "RAJVARDHAN SINGH SHEKHAWAT",
+    "father_name": "NARENDRA SINGH SHEKHAWAT",
+    "mother_name": "HANSA",
+    "enrollment_no": "24E1UCEIM00P041",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI042",
+    "candidate_name": "RONAK AGRAWAL",
+    "father_name": "SURENDRA AGRAWAL",
+    "mother_name": "NEETU AGRAWAL",
+    "enrollment_no": "24E1UCEIM00P042",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI043",
+    "candidate_name": "RUDRASHISH SINGH SHEKHAWAT",
+    "father_name": "GAJENDRA SINGH SHEKHAWAT",
+    "mother_name": "SUNITA KANWAR",
+    "enrollment_no": "24E1UCEIM40P043",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI044",
+    "candidate_name": "SANSKRITI SHARMA",
+    "father_name": "VIRENDRA NATH SHARMA",
+    "mother_name": "MALTI SHARMA",
+    "enrollment_no": "24E1UCEIF40P044",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI045",
+    "candidate_name": "SHILPA NAGAR",
+    "father_name": "CHANDRA PRAKASH NAGAR",
+    "mother_name": "MINAKSHI",
+    "enrollment_no": "24E1UCEIF30P045",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI046",
+    "candidate_name": "SHIVANI GURJAR",
+    "father_name": "SHANTI LAL GURJAR",
+    "mother_name": "RAM KANYA GURJAR",
+    "enrollment_no": "24E1UCEIF30P046",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI047",
+    "candidate_name": "SHIVANI RAWAL",
+    "father_name": "MUKESH RAWAL",
+    "mother_name": "REKHA RAWAL",
+    "enrollment_no": "24E1UCEIF10P047",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI048",
+    "candidate_name": "SHOOLESH TIWARI",
+    "father_name": "CHANDRA SHEKHAR TIWARI",
+    "mother_name": "RENU DEVI",
+    "enrollment_no": "24E1UCEIM40P048",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI049",
+    "candidate_name": "SHRADHA RAO",
+    "father_name": "RAMNARAYAN RAO",
+    "mother_name": "BABITA RAO",
+    "enrollment_no": "24E1UCEIF30P049",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI050",
+    "candidate_name": "SIMRAN",
+    "father_name": "RAJESH KUMAR",
+    "mother_name": "ISHIKA",
+    "enrollment_no": "24E1UCEIF40P050",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI051",
+    "candidate_name": "SUNIL KUMAR",
+    "father_name": "SITARAM RULANIYA",
+    "mother_name": "SAROJ DEVI",
+    "enrollment_no": "24E1UCEIM30P051",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI052",
+    "candidate_name": "TWINKLE RATHORE",
+    "father_name": "CHETRAM RATHORE",
+    "mother_name": "MAMTA RATHORE",
+    "enrollment_no": "24E1UCEIF30P052",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI053",
+    "candidate_name": "VASUDEV",
+    "father_name": "NAVEEN KAUSHIK",
+    "mother_name": "MANJU SHARMA",
+    "enrollment_no": "24E1UCEIM45P053",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI054",
+    "candidate_name": "VICKY BAIRWA",
+    "father_name": "RAMKHILADI BAIRWA",
+    "mother_name": "KAMLA DEVI",
+    "enrollment_no": "24E1UCEIM10P054",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI055",
+    "candidate_name": "VIKRAMJEET SABAL",
+    "father_name": "SHIV KUMAR SABAL",
+    "mother_name": "SEEMA DEVI",
+    "enrollment_no": "24E1UCEIM10P055",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI056",
+    "candidate_name": "VIMAL SAINI",
+    "father_name": "OMPRAKASH SAINI",
+    "mother_name": "RACHANA DEVI",
+    "enrollment_no": "24E1UCEIM30P056",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI057",
+    "candidate_name": "VINOD JANGID",
+    "father_name": "RAMDEEN",
+    "mother_name": "BABITA",
+    "enrollment_no": "24E1UCEIM30P057",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI058",
+    "candidate_name": "VIVEK KUMAR MISHRA",
+    "father_name": "RAJESH KUMAR MISHRA",
+    "mother_name": "PRATIBHA DEVI",
+    "enrollment_no": "24E1UCEIM05P058",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI059",
+    "candidate_name": "YASH VERMA",
+    "father_name": "CHANDRA PRAKASH",
+    "mother_name": "MADHU VERMA",
+    "enrollment_no": "24E1UCEIM10P059",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  },
+  {
+    "roll_no": "24EUCEI300",
+    "candidate_name": "HARSHITA MEENA",
+    "father_name": "KISHORE MEENA",
+    "mother_name": "LATA MEENA",
+    "enrollment_no": "24E1UCEIF20P300",
+    "degree_name": "B. Tech",
+    "branch_name": "Electro. Instru. & Control Engg."
+  }
+]
